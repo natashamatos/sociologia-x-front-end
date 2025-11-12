@@ -1,0 +1,121 @@
+:root {
+    /* Cores Institucionais */
+    --cor-principal: #609ff3;    
+    --cor-secundaria: #007BFF;   
+    --cor-texto-base: #1E1E1E;   
+    --cor-fundo-clara: #FFFFFF;  
+    --cor-acento-forte: #609ff3; 
+    --cor-suave: #F0F4F8;        
+}
+
+body {
+    background-color: var(--cor-fundo-clara);
+    font-family: 'Open Sans', 'Arial', sans-serif; /* Sugestão de fonte mais moderna */
+    color: var(--cor-texto-base);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    /* Suaviza a renderização de fontes */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+    max-width: 960px; /* Aumentado ligeiramente para melhor leitura */
+    margin: 40px auto;
+    padding: 0 24px; /* Mais padding para telas pequenas */
+}
+
+
+header {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); /* Sombra mais destacada */
+}
+
+header h1 {
+    margin: 0;
+    font-size: clamp(2em, 5vw, 3em); /* Otimização: Tamanho de fonte responsivo */
+    font-weight: 700;
+}
+
+nav a {
+    color: var(--cor-fundo-claro);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5em 1em;
+    display: inline-block;
+    transition: color 0.3s, background-color 0.3s;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    color: var(--cor-acento); /* Destaque em verde no hover */
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+h2 {
+    color: var(--cor-secundaria);
+    border-bottom: 2px solid var(--cor-suave);
+    padding-bottom: 8px;
+    margin-top: 48px;
+    font-size: clamp(1.5em, 4vw, 2em); /* Otimização: Tamanho de fonte responsivo */
+    font-weight: 600;
+}
+
+.conteudo-informativo p {
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.ilustracao-relacionada {
+    text-align: center;
+    margin: 40px 0;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: var(--cor-suave); /* Fundo sutil para destacar a imagem */
+}
+
+.ilustracao-relacionada img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    border: 3px solid var(--cor-principal); /* Borda mais forte para enquadrar */
+    display: block;
+    margin: 0 auto;
+}
+
+.trecho-cultural {
+    background-color: var(--cor-suave);
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 6px solid var(--cor-acento-forte); /* Linha lateral Vermelho Vinho */
+    margin: 40px 0;
+}
+
+.trecho-cultural .artista {
+    font-weight: 700;
+    color: var(--cor-acento-forte); /* Nome do artista em Vermelho Vinho */
+    margin-bottom: 15px;
+    display: block; /* Garante que fique em sua própria linha */
+    font-size: 1.1em;
+}
+
+.trecho-cultural .letra {
+    white-space: pre-wrap;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 1.15em;
+    color: #383838; /* Um tom de cinza escuro para manter a leitura suave */
+}
+
+footer {
+    background-color: var(--cor-principal);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+    margin-top: 50px;
+}

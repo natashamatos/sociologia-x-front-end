@@ -1,0 +1,146 @@
+:root {
+    /* Cores de Confiança e Seriedade (Baseado na ONU) */
+    --cor-principal: #609ff3;     /* Azul ONU */
+    --cor-acento: #609ff3;        /* Verde Esperança (para botões/ação) */
+    --cor-acento-hover: #609ff3;  /* Verde mais escuro para hover */
+    
+    /* Cores de Fundo e Texto para Alto Contraste */
+    --cor-fundo-claro: #ffffff;    /* Branco Puro */
+    --cor-fundo-suave: #f4f4f9;    /* Cinza Leve para o Body */
+    --cor-texto: #212121;         /* Cinza Chumbo Escuro */
+    --cor-borda-card: #609ff3;       /* Cinza claro para bordas */
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--cor-fundo-suave);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    margin: 0; /* Remove a margem padrão do body */
+    padding: 0;
+}
+
+h1, h2 {
+    color: var(--cor-texto); /* Títulos em cor escura para alto contraste */
+    line-height: 1.2;
+}
+
+/* Estilo para ocultar o título de acessibilidade no HTML */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+header {
+    background-color: var(--cor-principal); /* Azul principal */
+    color: var(--cor-fundo-claro);
+    padding: 1.5em 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Sombra para destacar */
+}
+
+header h1 {
+    color: var(--cor-fundo-claro);
+    margin: 0;
+    font-size: 2em;
+}
+
+nav a {
+    color: var(--cor-fundo-claro);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5em 1em;
+    display: inline-block;
+    transition: color 0.3s, background-color 0.3s;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    color: var(--cor-acento); /* Destaque em verde no hover */
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 30px; /* Aumentado o gap para melhor visual */
+    justify-content: center;
+    padding: 40px 20px; /* Aumentado o padding */
+}
+
+.card {
+    /* Define uma largura flexível (1) e uma largura base de 300px */
+    flex: 1 1 300px; 
+    max-width: 350px; /* Largura máxima para evitar cards muito grandes */
+    
+    background-color: var(--cor-fundo-claro);
+    border: 1px solid var(--cor-borda-card);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+    transition: transform 0.3s, box-shadow 0.3s; /* Adiciona transição para o hover */
+    
+    /* Destaque sutil com a cor principal no topo */
+    border-top: 5px solid var(--cor-principal); 
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efeito de elevação sutil */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/*  Ajuste para a imagem dentro do cartão */
+.card img {
+    width: 100%;
+    /* Garante que a imagem tenha uma altura consistente para todos os cards */
+    height: 200px; 
+    object-fit: cover; /* Recorta a imagem para cobrir a área sem distorcer */
+    display: block;
+}
+
+/* Estilo para o conteúdo de texto e botões */
+.card-content {
+    padding: 20px;
+}
+
+.card-content h2 {
+    margin-top: 0;
+    color: var(--cor-principal);
+    font-size: 1.5em;
+}
+
+.card-content p {
+    margin-bottom: 15px;
+}
+
+/* Estilo para o link "Saiba Mais" */
+.card-content a {
+    display: inline-block;
+    background-color: var(--cor-acento); /* Verde como cor de ação */
+    color: var(--cor-fundo-claro);
+    padding: 0.6em 1.2em;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.card-content a:hover {
+    background-color: var(--cor-acento-hover); /* Verde mais escuro no hover */
+}
+
+footer {
+    background-color: var(--cor-principal);
+    color: var(--cor-fundo-claro);
+    text-align: center;
+    padding: 1em 0;
+    margin-top: 235px; /* Espaço entre o conteúdo e o rodapé */
+}
